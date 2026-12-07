@@ -1,5 +1,5 @@
 DATA PROFILING REPORT
-
+========================================
 
 1. DATASET OVERVIEW
 Total rows: 160
