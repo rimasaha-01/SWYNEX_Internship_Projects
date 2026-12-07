@@ -1,0 +1,12 @@
+Check,Result
+Total rows,160
+Total columns,6
+Missing values,0
+Duplicate rows,0
+Duplicate event IDs,0
+Duplicate order IDs,0
+Invalid timestamps,0
+Negative amounts,0
+Invalid event ID formats,0
+Invalid order ID formats,0
+Chronological timestamps,True

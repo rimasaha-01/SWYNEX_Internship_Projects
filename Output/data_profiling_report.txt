@@ -1,0 +1,40 @@
+DATA PROFILING REPORT
+
+
+1. DATASET OVERVIEW
+Total rows: 160
+Total columns: 6
+
+2. COLUMN DATA TYPES
+event_id                      str
+order_id                      str
+updated_at    datetime64[us, UTC]
+region                        str
+amount                      int64
+status                        str
+
+3. MISSING VALUES
+event_id      0
+order_id      0
+updated_at    0
+region        0
+amount        0
+status        0
+
+4. KEY UNIQUENESS
+Unique event IDs: 160
+Unique order IDs: 160
+
+5. TIMESTAMP RANGE
+Earliest: 2026-01-01 08:00:00+00:00
+Latest: 2026-01-07 23:00:00+00:00
+
+6. AMOUNT STATISTICS
+count    160.000000
+mean     518.806250
+std      260.044299
+min      102.000000
+25%      271.750000
+50%      517.000000
+75%      733.250000
+max      990.000000

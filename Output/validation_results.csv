@@ -1,0 +1,4 @@
+Test Case,Expected Result,Observed Result,Status,Evidence
+Event ID Uniqueness,0 duplicate event IDs,0,PASS,Duplicate event ID count
+Timestamp Validity,0 invalid timestamps,0,PASS,Invalid timestamp count after datetime conversion
+Amount Non-Negativity,0 negative amounts,0,PASS,Negative amount count
